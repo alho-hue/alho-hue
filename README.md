@@ -92,15 +92,23 @@ focused on building digital products and solutions.
 
 ---
 
+
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://discord.com/users/1005453421047980122">
-    <img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
   <a href="mailto:alhousseynid504@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+  <a href="https://discord.com/users/1005453421047980122">
+    <img src="https://img.shields.io/badge/Discord-Let's%20Talk-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+  <a href="https://github.com/alho-hue">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  Open to interesting projects, collaborations, and meaningful conversations.
 </p>
 
 <p align="center">
