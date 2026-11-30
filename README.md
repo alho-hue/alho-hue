@@ -93,24 +93,27 @@ focused on building digital products and solutions.
 ---
 
 
-## 🤝 Let's Connect
+
+## 🌐 Find Me Around the Web
 
 <p align="center">
   <a href="mailto:alhousseynid504@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-0D1117?style=flat-square&logo=gmail&logoColor=EA4335" />
   </a>
-  <a href="https://discord.com/users/1005453421047980122">
-    <img src="https://img.shields.io/badge/Discord-Let's%20Talk-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
+  &nbsp;
   <a href="https://github.com/alho-hue">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-alho--hue-0D1117?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://discord.com/users/1005453421047980122">
+    <img src="https://img.shields.io/badge/Discord-ffomix.ax-0D1117?style=flat-square&logo=discord&logoColor=5865F2" />
   </a>
 </p>
 
 <p align="center">
-  Open to interesting projects, collaborations, and meaningful conversations.
+  <sub>Have an idea, a project, or just want to connect? My inbox is open.</sub>
 </p>
 
 <p align="center">
-  <i>"Learn continuously. Build intentionally. Improve relentlessly."</i>
+  <b>ffomix.ax</b> · Building ideas into reality.
 </p>
